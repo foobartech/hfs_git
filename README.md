@@ -48,6 +48,7 @@
 |tls-shunt-proxy     |0.9.3                   |
 |trojan-oxide        |20221127-b26e472        |
 |trojan-rust         |0.7.3-a3db5c5           |
+|tsubasa             |314                     |
 |tuic                |1.0.0-0acf484           |
 |tuic-Itsusinn       |1.8.11                  |
 |usque               |1.4.2                   |
